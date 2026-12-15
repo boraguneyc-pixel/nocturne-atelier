@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #07060a;
+  --color-surface: #110f16;
+  --color-surface-elevated: #191622;
+  --color-hairline: #2a2438;
+  --color-hairline-hover: #52466b;
+  --color-ink: #f4efe6;
+  --color-ink-muted: #a49bb5;
+  --color-ember: #ff5c1a;
+  --color-violet: #8b5cf6;
+  --color-crimson: #dc2626;
+
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: #07060a;
+  color: #f4efe6;
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #07060a;
+  color: #f4efe6;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(255, 92, 26, 0.28);
+  color: #f4efe6;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes emberPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 92, 26, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(255, 92, 26, 0);
+  }
+}
+
+.ember-pulse {
+  animation: emberPulse 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom midnight scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07060a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2438;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52466b;
+}
