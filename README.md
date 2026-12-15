@@ -11,6 +11,8 @@
 
 ## Live Preview & Routes
 
+- **Live Demo (Vercel):** [https://nocturne-atelier-two.vercel.app](https://nocturne-atelier-two.vercel.app)
+- **GitHub Repository:** [https://github.com/boraguneyc-pixel/nocturne-atelier](https://github.com/boraguneyc-pixel/nocturne-atelier)
 - **Storefront (`/`)** — 90vh full-bleed candlelit hero with interactive **Look Index** pins (`[01] Velvet Cloak`, `[02] Obsidian Lantern`, `[03] Bat Candelabra`), sticky `260px` index/filter sidebar, asymmetric frameless editorial gallery (`FIG. 01–02` lead row + 3-column rhythm), and Midnight Atelier Lookbook triptych.
 - **Product Dossier (`/product/[id]`)** — 60/40 architectural detail page with live variant stock validation, metric `cm` Edition & Size Guide modal, and 3 collapsible accordions (`Craft & Materials`, `Care & Ritual Notes`, `Shipping & Demo Info`).
 - **Studio Admin Console (`/admin`)** — No-login dark operations dashboard with 4 KPI cards, inline unit price inputs, variant stock stepper chips (`0` stock crimson alert), visual stock depth bars, right Slide-Over Editor Drawer, 2-click delete, JSON export, Demo Data reset, and Demo Orders ledger.
